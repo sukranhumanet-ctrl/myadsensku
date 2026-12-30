@@ -5,9 +5,12 @@ import os, sys
 
 # ===== KONFIGURASI =====
 SITE   = "Rawat Mobil"
-DOMAIN = "https://domain-anda.com"          # tanpa garis miring di akhir
-EMAIL  = "email@domain-anda.com"            # WAJIB email aktif milik Anda
-PUB    = "ca-pub-8476774265191060"
+DOMAIN = "https://myadsensku.vercel.app"         # tanpa garis miring di akhir
+EMAIL  = "email@myadsensku.vercel.app"
+# Iklan Adsterra
+POPUNDER = '<script data-cfasync="false" src="https://afders.org/1/8320ab8f032f591631d511ff4e77e709"></script>'
+NATIVE_BANNER = """<script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/83d823cabd259065caeab29638ebabed"></script>
+<div id="container-83d823cabd259065caeab29638ebabed"></div>"""
 OUT    = sys.argv[1] if len(sys.argv) > 1 else "situs"
 
 # ===== ARTIKEL (ganti dengan tulisan ORISINAL Anda; tambah sebanyak mungkin) =====
@@ -50,22 +53,22 @@ HALAMAN = {
 <li>Kami mengutamakan buku manual dan spesifikasi pabrikan sebagai sumber utama.</li>
 <li>Kami memperbarui artikel jika ada informasi yang berubah.</li></ul>
 <h2>Transparansi</h2>
-<p>Situs ini ditampilkan dengan iklan dari Google AdSense untuk membiayai operasionalnya. Iklan tidak memengaruhi isi artikel. Kami tidak menjual jasa bengkel, suku cadang, atau asuransi.</p>
+<p>Situs ini ditampilkan dengan iklan dari Adsterra untuk membiayai operasionalnya. Iklan tidak memengaruhi isi artikel. Kami tidak menjual jasa bengkel, suku cadang, atau asuransi.</p>
 <p>Punya saran atau menemukan kesalahan? Hubungi kami lewat halaman <a href="/kontak.html">Kontak</a>.</p>"""),
 "kontak": ("Kontak", f"Hubungi tim {SITE} untuk saran, koreksi, atau kerja sama.", f"""
 <p>Kami senang mendengar masukan dari pembaca.</p>
 <p><strong>Email:</strong> <a href="mailto:{EMAIL}">{EMAIL}</a></p>
 <p>Anda dapat menghubungi kami untuk koreksi artikel, saran topik, pertanyaan tentang kebijakan privasi, atau permintaan kerja sama. Kami berusaha membalas dalam 2–3 hari kerja.</p>
 <p>Catatan: kami tidak dapat mendiagnosis kendaraan secara pribadi. Untuk masalah pada mobil Anda, hubungi bengkel resmi atau mekanik terpercaya.</p>"""),
-"privasi": ("Kebijakan Privasi", f"Kebijakan privasi {SITE}: data apa yang dikumpulkan, cookie, dan iklan Google AdSense.", f"""
-<p>Terakhir diperbarui: 11 November 2026. Kebijakan ini menjelaskan bagaimana {SITE} ({DOMAIN}) memperlakukan informasi pengunjung.</p>
+"privasi": ("Kebijakan Privasi", f"Kebijakan privasi {SITE}: data apa yang dikumpulkan, cookie, dan iklan Adsterra.", f"""
+<p>Terakhir diperbarui: 30 Desember 2026. Kebijakan ini menjelaskan bagaimana {SITE} ({DOMAIN}) memperlakukan informasi pengunjung.</p>
 <h2>Informasi yang dikumpulkan</h2>
 <p>Kami tidak meminta Anda mendaftar dan tidak menjual data pribadi. Seperti kebanyakan situs, server kami dapat mencatat data teknis standar seperti alamat IP, jenis browser, halaman yang dibuka, dan waktu kunjungan untuk keamanan dan analisis lalu lintas. Jika Anda mengirim email kepada kami, alamat dan isi pesan hanya dipakai untuk membalas Anda.</p>
 <h2>Cookie</h2>
 <p>Cookie adalah berkas kecil yang disimpan di perangkat Anda. Kami dan mitra iklan memakai cookie untuk menampilkan dan mengukur iklan. Anda dapat mengatur atau menghapus cookie lewat pengaturan browser.</p>
-<h2>Google AdSense dan iklan pihak ketiga</h2>
-<p>Kami memakai Google AdSense. Google sebagai vendor pihak ketiga memakai cookie untuk menayangkan iklan berdasarkan kunjungan Anda ke situs ini dan situs lain. Penggunaan cookie iklan memungkinkan Google dan mitranya menampilkan iklan yang relevan bagi Anda.</p>
-<p>Anda dapat memilih keluar dari iklan yang dipersonalisasi lewat <a href="https://adssettings.google.com" rel="noopener" target="_blank">Pengaturan Iklan Google</a>. Informasi lebih lanjut tentang cara Google menggunakan data tersedia di <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">policies.google.com/technologies/partner-sites</a>.</p>
+<h2>Adsterra dan iklan pihak ketiga</h2>
+<p>Kami memakai jaringan iklan Adsterra, termasuk format popunder (membuka tab atau jendela baru) dan native banner. Adsterra dan mitranya dapat memakai cookie atau teknologi serupa serta memproses data teknis seperti alamat IP, jenis perangkat, dan browser untuk menayangkan dan mengukur iklan.</p>
+<p>Anda dapat membatasi cookie lewat pengaturan browser. Isi situs pengiklan berada di luar kendali kami.</p>
 <h2>Tautan ke situs lain</h2>
 <p>Artikel kami dapat berisi tautan ke situs lain. Kami tidak bertanggung jawab atas kebijakan privasi situs tersebut.</p>
 <h2>Anak-anak</h2>
@@ -88,7 +91,7 @@ HALAMAN = {
 <p>Informasi di {SITE} bersifat edukasi umum dan bukan nasihat teknis, hukum, atau profesional.</p>
 <p>Kendaraan memiliki spesifikasi dan interval perawatan yang berbeda. Untuk keputusan perawatan atau perbaikan, ikuti buku manual pabrikan dan konsultasikan dengan mekanik atau bengkel resmi yang berkualifikasi.</p>
 <p>Jika Anda menduga kendaraan tidak aman dikendarai, hentikan di tempat aman dan hubungi bantuan profesional. Kami tidak bertanggung jawab atas kerusakan atau kerugian akibat tindakan yang Anda ambil berdasarkan isi situs ini.</p>
-<p>Situs ini menampilkan iklan pihak ketiga (Google AdSense). Keberadaan iklan bukan merupakan rekomendasi dari kami terhadap produk atau layanan yang diiklankan.</p>"""),
+<p>Situs ini menampilkan iklan pihak ketiga (Adsterra). Keberadaan iklan bukan merupakan rekomendasi dari kami terhadap produk atau layanan yang diiklankan.</p>"""),
 }
 
 CSS = """:root{--bg:#f6f7f8;--card:#fff;--ink:#16191c;--muted:#5f6b76;--line:#dfe3e7;--accent:#d98e00;--dark:#16191c}
@@ -117,14 +120,13 @@ def shell(title, desc, path, body, extra=""):
 <title>{title}</title><meta name="description" content="{desc}">
 <link rel="canonical" href="{url}"><meta name="robots" content="index,follow">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">
-<meta name="google-adsense-account" content="{PUB}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={PUB}" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/style.css">{extra}</head>
 <body><header><div class="wrap bar"><a class="logo" href="/">RAWAT<b>MOBIL</b></a>
 <nav><a href="/">Beranda</a><a href="/#artikel">Artikel</a><a href="/tentang.html">Tentang</a><a href="/kontak.html">Kontak</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap"><p>© 2026 {SITE}. Informasi edukasi independen tentang perawatan mobil.</p>
 <a href="/privasi.html">Kebijakan Privasi</a><a href="/syarat.html">Syarat &amp; Ketentuan</a><a href="/disclaimer.html">Disclaimer</a><a href="/tentang.html">Tentang</a><a href="/kontak.html">Kontak</a></div></footer>
+{POPUNDER}
 </body></html>"""
 
 def write(rel, content):
@@ -138,14 +140,15 @@ write("style.css", CSS)
 items = "".join(f'<a href="/artikel/{a["slug"]}.html"><strong>{a["title"]}</strong><span>{a["desc"]}</span></a>' for a in ARTIKEL)
 home = f"""<section class="hero"><h1>Perawatan mobil, dijelaskan sederhana.</h1>
 <p>Panduan independen untuk memahami perawatan rutin mobil: ban, rem, aki, oli, dan cairan, tanpa istilah yang membingungkan.</p></section>
-<h2 id="artikel">Artikel terbaru</h2><div class="list">{items}</div>"""
+<h2 id="artikel">Artikel terbaru</h2><div class="list">{items}</div>
+{NATIVE_BANNER}"""
 write("index.html", shell(f"{SITE} | Panduan Perawatan Mobil untuk Pengemudi Sehari-hari", "Panduan independen perawatan mobil rutin: ban, rem, aki, oli, dan cairan dalam bahasa sederhana.", "/", home))
 
 # Artikel
 for a in ARTIKEL:
     path = f"/artikel/{a['slug']}.html"; urls.append(path)
     ld = f'<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"{a["title"]}","datePublished":"{a["date"]}","author":{{"@type":"Organization","name":"{SITE}"}},"publisher":{{"@type":"Organization","name":"{SITE}"}}}}</script>'
-    body = f'<article><h1>{a["title"]}</h1><div class="meta">Diterbitkan {a["date"]} · {SITE}</div>{a["body"]}<p class="meta">Catatan: informasi bersifat umum. Selalu rujuk buku manual kendaraan Anda. Lihat <a href="/disclaimer.html">Disclaimer</a>.</p></article>'
+    body = f'<article><h1>{a["title"]}</h1><div class="meta">Diterbitkan {a["date"]} · {SITE}</div>{a["body"]}<p class="meta">Catatan: informasi bersifat umum. Selalu rujuk buku manual kendaraan Anda. Lihat <a href="/disclaimer.html">Disclaimer</a>.</p></article>{NATIVE_BANNER}'
     write(path.lstrip("/"), shell(f'{a["title"]} | {SITE}', a["desc"], path, body, ld))
 
 # Halaman wajib
@@ -153,8 +156,7 @@ for slug, (t, d, b) in HALAMAN.items():
     path = f"/{slug}.html"; urls.append(path)
     write(path.lstrip("/"), shell(f"{t} | {SITE}", d, path, f'<div class="page"><h1>{t}</h1>{b}</div>'))
 
-# ads.txt, robots, sitemap, 404
-write("ads.txt", f"google.com, pub-{PUB.split('pub-')[1]}, DIRECT, f08c47fec0942fa0\n")
+# robots, sitemap, 404
 write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
